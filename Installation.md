@@ -116,7 +116,9 @@ follow the instruction and paste the `sudo env PATH=$PATH:.....` into terminal
 ## Backend is now setup, you can use `mongo` shell to check if the database is being populated at all, if it isn't working lmk so I can help you debug
 
 
+## Set up frontend just deploy the app with whatever server you like (nginx, Apache, etc), just remember to change `config.js` in `wormboard/frontend/` to point to the right backend url and port. 
 
+Also make sure your 3001 TCP port is open for incoming so frontend can make the request.
 
 
 
