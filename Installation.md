@@ -65,6 +65,11 @@ Install Mongodb community edition
 `sudo chmod -R a+wxr /var/log/mongodb`
 `sudo chown -R $USER:$USER /var/log/mongodb`
 
+### start the db using:
+
+`mongod --fork --logpath /var/log/mongodb/mongod.log --port 27017`
+
+
 ### Install PM2 (a process manager for Node.js applications)
 
 `npm i pm2 -g` or `yarn global add pm2`
