@@ -59,15 +59,18 @@ Install Mongodb community edition
 ### make sure mongodb can write to /var/log/mongodb/ and /data/db/
 
 `sudo mkdir -p /data/db`
+
 `sudo chmod -R a+wxr /data`
+
 `sudo chown -R $USER:$USER /data`
 
 `sudo chmod -R a+wxr /var/log/mongodb`
+
 `sudo chown -R $USER:$USER /var/log/mongodb`
 
 ### start the db using:
 
-`mongod --fork --logpath /var/log/mongodb/mongod.log --port 27017`
+`mongod --fork --logpath /var/log/mongodb/mongod.log --port 27017 --logappend`
 
 
 ### Install PM2 (a process manager for Node.js applications)
